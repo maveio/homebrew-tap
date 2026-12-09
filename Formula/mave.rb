@@ -1,29 +1,29 @@
 class Mave < Formula
   desc "Manage Mave videos, collections, and uploads from the command line"
   homepage "https://github.com/maveio/mave-cli"
-  version "0.2.1"
+  version "0.2.2"
   license "AGPL-3.0-or-later"
 
   on_macos do
     depends_on macos: :ventura
     on_arm do
-      url "https://github.com/maveio/mave-cli/releases/download/v0.2.1/mave-0.2.1-macos_arm64.tar.gz"
-      sha256 "2a70d7ea57214877c458b03f07a959dcc6c53f4929ba14f86f4f4f56f8f9b117"
+      url "https://github.com/maveio/mave-cli/releases/download/v0.2.2/mave-0.2.2-macos_arm64.tar.gz"
+      sha256 "75cb47c6d2e6bde5d2a039d899b741cf8d4e6b7ff161a7d6806bfb8385e5da19"
     end
     on_intel do
-      url "https://github.com/maveio/mave-cli/releases/download/v0.2.1/mave-0.2.1-macos_x86_64.tar.gz"
-      sha256 "0cdd573c35e565d9a7dbb2aad983c428b5a4fa68a745e024c5015b312a6b4c64"
+      url "https://github.com/maveio/mave-cli/releases/download/v0.2.2/mave-0.2.2-macos_x86_64.tar.gz"
+      sha256 "74c39e2f14d227f39c083abaa0cb3cf2a08977064cde15dd9e8fc2e4813a271a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/maveio/mave-cli/releases/download/v0.2.1/mave-0.2.1-linux_arm64.tar.gz"
-      sha256 "3a17d54bb52d19eebcff055c1d4049008b9db624502f50f838e21fcdcb648336"
+      url "https://github.com/maveio/mave-cli/releases/download/v0.2.2/mave-0.2.2-linux_arm64.tar.gz"
+      sha256 "4b35c221fc33168f2b6d47f51c4baaa2a3c956e17a930cdbf41e3025e16ab12a"
     end
     on_intel do
-      url "https://github.com/maveio/mave-cli/releases/download/v0.2.1/mave-0.2.1-linux_x86_64.tar.gz"
-      sha256 "87af25d02c79a776ed7abaa1b28718e63f8f6336c7eb555184db417933ff37fd"
+      url "https://github.com/maveio/mave-cli/releases/download/v0.2.2/mave-0.2.2-linux_x86_64.tar.gz"
+      sha256 "6f19f8415376aa856338aa76978aa1bb9ce5411772da60c8c59840006d0a1095"
     end
   end
 
